@@ -20,6 +20,7 @@ sudo apt install -y zsh git curl wget fzf zoxide eza chafa unzip bat
 cp ~/.zshrc ~/.zshrc.backup   # if you have one already
 git clone https://github.com/6aru/zsh-starter.git
 cp zsh-starter/.zshrc ~/.zshrc
+cp zsh-starter/.p10k.zsh ~/.p10k.zsh
 chsh -s $(which zsh)
 ```
 Log out and back in. Zinit and every plugin install themselves on first launch.
